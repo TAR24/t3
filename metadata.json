@@ -1,0 +1,6 @@
+{
+  "name": "CVora",
+  "description": "CVora – Professional Resume, CV & Cover Letter Builder with ATS Checker, AI Assistant, and 50+ Customizable Templates",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
